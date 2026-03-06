@@ -1,0 +1,30 @@
+<?php
+/** @var \KarenRumbie\ClearCart\Block\Cart\ClearButton $block */
+?>
+<?php if ($block->hasCartItems()): ?>
+<div class="clear-cart-wrapper" data-bind="scope: 'powerfleet-clear-cart'">
+    <button type="button"
+            class="action clear-cart primary"
+            id="clear-cart-btn"
+            data-bind="click: clearCart, css: {loading: isLoading()}"
+            title="<?= $block->escapeHtmlAttr(__('Clear Cart')) ?>">
+        <span><?= $block->escapeHtml(__('Clear Cart')) ?></span>
+    </button>
+</div>
+
+<script type="text/x-magento-init">
+{
+    "*": {
+        "Magento_Ui/js/core/app": {
+            "components": {
+                "powerfleet-clear-cart": {
+                    "component": "Powerfleet_ClearCart/js/action/clear-cart",
+                    "clearCartUrl": "<?= $block->escapeUrl($block->getClearCartUrl()) ?>",
+                    "formKey": "<?= $block->escapeHtml($block->getFormKey()) ?>"
+                }
+            }
+        }
+    }
+}
+</script>
+<?php endif; ?>

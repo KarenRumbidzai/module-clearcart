@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+    <referenceContainer name="checkout.cart.container">
+        <container name="cart.clear" label="Clear Cart Container" htmlTag="div" htmlClass="cart-clear" after="checkout.cart.form" />
+    </referenceContainer>
+    
+    <block class="KarenRumbie\ClearCart\Block\Cart\ClearButton"
+        name="clearcart.button"
+        template="KarenRumbie_ClearCart::cart/clear_button.phtml" />
+    <move element="clearcart.button" destination="cart.clear" before="-"/>
+    </body>
+</page>

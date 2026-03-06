@@ -1,0 +1,23 @@
+{
+  "name": "karenrumbie/clearcart",
+ "description": "Magento 2 clear cart Module",
+  "type": "magento2-module",
+  "version": "1.0.0",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Karen",
+      "email": "karen@kashiri.org",
+      "role": "Magento 2 Frontend Developer"
+    }
+  ],
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "Powerfleet\\ClearCart\\": ""
+    }
+  }
+}
+
