@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace KarenRumbie\ClearCart\Block\Cart;
+namespace KRMDev\ClearCart\Block\Cart;
 
 use Magento\Checkout\Model\Session as CheckoutSession;
 use Magento\Framework\Data\Form\FormKey;

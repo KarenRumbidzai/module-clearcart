@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace KarenRumbie\ClearCart\Controller\Cart;
+namespace KRMDev\ClearCart\Controller\Cart;
 
 use Magento\Checkout\Model\Session as CheckoutSession;
 use Magento\Framework\App\Action\HttpPostActionInterface;

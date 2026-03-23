@@ -1,8 +1,8 @@
 <?php
-/** @var \KarenRumbie\ClearCart\Block\Cart\ClearButton $block */
+/** @var \KRMDev\ClearCart\Block\Cart\ClearButton $block */
 ?>
 <?php if ($block->hasCartItems()): ?>
-<div class="clear-cart-wrapper" data-bind="scope: 'powerfleet-clear-cart'">
+<div class="clear-cart-wrapper" data-bind="scope: 'krmdev-clear-cart'">
     <button type="button"
             class="action clear-cart primary"
             id="clear-cart-btn"
@@ -17,8 +17,8 @@
     "*": {
         "Magento_Ui/js/core/app": {
             "components": {
-                "powerfleet-clear-cart": {
-                    "component": "Powerfleet_ClearCart/js/action/clear-cart",
+                "krmdev-clear-cart": {
+                    "component": "KRMDev_ClearCart/js/action/clear-cart",
                     "clearCartUrl": "<?= $block->escapeUrl($block->getClearCartUrl()) ?>",
                     "formKey": "<?= $block->escapeHtml($block->getFormKey()) ?>"
                 }

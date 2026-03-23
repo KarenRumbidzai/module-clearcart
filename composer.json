@@ -1,5 +1,5 @@
 {
-  "name": "karenrumbie/clearcart",
+  "name": "krmdev/clearcart",
  "description": "Magento 2 clear cart Module",
   "type": "magento2-module",
   "version": "1.0.0",
@@ -16,7 +16,7 @@
       "registration.php"
     ],
     "psr-4": {
-      "Powerfleet\\ClearCart\\": ""
+      "KRMDev\\ClearCart\\": ""
     }
   }
 }
